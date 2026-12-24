@@ -13,6 +13,7 @@
 3. **Leonard Stimpfle** (co-promotor) — EU ETS prices, overlapping policies, and firm outcomes.
 4. **Victoria Chiseliov** — EV adoption and charging flexibility using observational data and field experiments.
 5. **Mark Vergouwen** — residential electricity demand and flexibility using observational data.
+6. **Jietse Roose** — electricity markets 
 
 ## Guest lectures
 
